@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Wanderlust Travels</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+      body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #fff;
+}
+
+.navbar nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #333;
+}
+
+.btn-orange {
+  background: #e67e22;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  background: url("https://picsum.photos/1200/500?mountain") center/cover;
+  height: 450px;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.hero-content {
+  margin-left: 50px;
+}
+
+.search-box select,
+.search-box button {
+  padding: 10px;
+  margin: 5px;
+}
+
+/* FEATURES */
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px;
+  background: white;
+}
+
+/* DESTINATIONS */
+.destinations {
+  padding: 40px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 10px;
+  text-align: center;
+}
+
+/* TOURS */
+.tours {
+  padding: 40px;
+  background: white;
+}
+
+.btn-blue {
+  background: #2c3e50;
+  color: white;
+  padding: 10px;
+  border: none;
+}
+
+/* ABOUT */
+.about {
+  display: flex;
+  padding: 40px;
+  gap: 20px;
+}
+
+/* CONTACT */
+.contact {
+  padding: 40px;
+  background: white;
+}
+
+.contact form input,
+.contact form textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #2c3e50;
+  color: white;
+}
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">⛰️ Wanderlust Travels</div>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Destinations</a>
+    <a href="#">Tours</a>
+    <a href="#">About Us</a>
+    <a href="#">Blog</a>
+    <a href="#">Contact</a>
+    <button class="btn-orange">Plan Your Trip</button>
+  </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Explore the World With Us</h1>
+    <p>Discover Your Next Adventure Today!</p>
+
+    <div class="search-box">
+      <select><option>Destination</option></select>
+      <select><option>Tour Type</option></select>
+      <select><option>Duration</option></select>
+      <button class="btn-orange">Search Tours</button>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+  <div class="feature">
+    ⭐
+    <h3>Tailored Itineraries</h3>
+    <p>Custom trips crafted just for you.</p>
+  </div>
+  <div class="feature">
+    👥
+    <h3>Expert Guides</h3>
+    <p>Travel with local experts.</p>
+  </div>
+  <div class="feature">
+    💲
+    <h3>Best Price Guarantee</h3>
+    <p>Unbeatable prices & great deals.</p>
+  </div>
+</section>
+
+<!-- POPULAR DESTINATIONS -->
+<section class="destinations">
+  <h2>Popular Destinations</h2>
+
+  <div class="cards">
+    <div class="card">
+      <img src="https://picsum.photos/300/200?1">
+      <h4>Santorini, Greece</h4>
+      <button>View More</button>
+    </div>
+
+    <div class="card">
+      <img src="https://picsum.photos/300/200?2">
+      <h4>Kyoto, Japan</h4>
+      <button>View More</button>
+    </div>
+
+    <div class="card">
+      <img src="https://picsum.photos/300/200?3">
+      <h4>Swiss Alps, Switzerland</h4>
+      <button>View More</button>
+    </div>
+
+    <div class="card">
+      <img src="https://picsum.photos/300/200?4">
+      <h4>Bali, Indonesia</h4>
+      <button>View More</button>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED TOURS -->
+<section class="tours">
+  <h2>Featured Tours</h2>
+
+  <div class="tour">
+    <h4>Mystical Machu Picchu</h4>
+    <p>6 Days / from $1,299</p>
+  </div>
+
+  <div class="tour">
+    <h4>Safari Adventure in Kenya</h4>
+    <p>8 Days / from $1,850</p>
+  </div>
+
+  <div class="tour">
+    <h4>Golden Route of Italy</h4>
+    <p>7 Days / from $1,499</p>
+  </div>
+
+  <button class="btn-blue">View All Tours</button>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <img src="https://picsum.photos/500/300?5">
+  <div>
+    <h2>About Us</h2>
+    <p>"An amazing experience!" – Sarah M.</p>
+    <p>"The best vacation ever!" – James R.</p>
+    <button class="btn-blue">Learn More</button>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+  <h2>Get in Touch</h2>
+
+  <form>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Email Address">
+    <textarea placeholder="Message"></textarea>
+    <button class="btn-orange">Send Message</button>
+  </form>
+
+  <div class="info">
+    <p>📞 +1 800 123 4567</p>
+    <p>✉️ info@wanderlusttravels.com</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© Wanderlust Travels</p>
+</footer>
+
+</body>
+      </html>
